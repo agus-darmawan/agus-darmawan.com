@@ -22,7 +22,7 @@ importers:
         version: 4.6.1
       '@tanstack/react-query':
         specifier: ^5.108.7
-        version: 5.108.7(@types/react@19.3.3)(react@19.3.1)
+        version: 5.108.7(@types/react@19.3.4)(react@19.3.1)
       clsx:
         specifier: ^2.1.1
         version: 2.1.1
@@ -43,13 +43,13 @@ importers:
         version: 0.19.1
       lucide-react:
         specifier: ^1.89.0
-        version: 1.89.0(@types/react@19.3.3)(react@19.3.1)
+        version: 1.89.0(@types/react@19.3.4)(react@19.3.1)
       next:
         specifier: 16.5.3
         version: 16.5.3(@babel/core@7.29.7)(@opentelemetry/api@1.9.1)(@playwright/test@1.66.0)(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       next-intl:
         specifier: ^4.17.2
-        version: 4.17.2(@swc/helpers@0.5.24)(@types/react@19.3.3)(next@16.5.3(@babel/core@7.29.7)(@opentelemetry/api@1.9.1)(@playwright/test@1.66.0)(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)
+        version: 4.17.2(@swc/helpers@0.5.24)(@types/react@19.3.4)(next@16.5.3(@babel/core@7.29.7)(@opentelemetry/api@1.9.1)(@playwright/test@1.66.0)(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)
       next-themes:
         specifier: ^0.4.6
         version: 0.4.6(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -112,7 +112,7 @@ importers:
         version: 4.6.7
       zustand:
         specifier: ^5.1.0
-        version: 5.1.0(@types/react@19.3.3)(react@19.3.1)
+        version: 5.1.0(@types/react@19.3.4)(react@19.3.1)
     devDependencies:
       '@biomejs/biome':
         specifier: 2.6.10
@@ -134,7 +134,7 @@ importers:
         version: 4.3.5
       '@tanstack/react-query-devtools':
         specifier: ^5.108.7
-        version: 5.108.7(@tanstack/react-query@5.108.7(@types/react@19.3.3)(react@19.3.1))(@types/react@19.3.3)(react@19.3.1)
+        version: 5.108.7(@tanstack/react-query@5.108.7(@types/react@19.3.4)(react@19.3.1))(@types/react@19.3.4)(react@19.3.1)
       '@types/hast':
         specifier: ^3.0.5
         version: 3.0.5
@@ -148,11 +148,11 @@ importers:
         specifier: ^8.0.2
         version: 8.0.2
       '@types/react':
-        specifier: ~19.3.3
-        version: 19.3.3
+        specifier: ~19.3.4
+        version: 19.3.4
       '@types/react-dom':
         specifier: ~19.3.0
-        version: 19.3.0(@types/react@19.3.3)
+        version: 19.3.0(@types/react@19.3.4)
       '@typescript/native':
         specifier: npm:typescript@^7.0.2
         version: typescript@7.0.2
@@ -2079,8 +2079,8 @@ packages:
     peerDependencies:
       '@types/react': ^19.3.0
 
-  '@types/react@19.3.3':
-    resolution: {integrity: sha512-K8uWpJc4teiuOPdiP1umjeA9rGMgVPiXuoL66fcS1QlwBT1WMqY8PORmub9FadopIs+RCW6siYEs7Lpq+vDlog==}
+  '@types/react@19.3.4':
+    resolution: {integrity: sha512-T+yZThgNTZ3fbdj82vUZZMO8JtHd6YiHXHhd65LkIyi8wrWmc3rMXgQsFM0M7AqNqkr+A0Yvvg9+Do6MlK5GbA==}
 
   '@types/unist@2.0.11':
     resolution: {integrity: sha512-CmBKiL6NNo/OqgmMn95Fk9Whlp2mtvIv+KNpQKN2F4SjvrEesubTRWGYSg+BnWZOnlCaSTU1sMpsBOzgbYhnsA==}
@@ -2371,6 +2371,11 @@ packages:
     engines: {node: '>=6.0.0'}
     hasBin: true
 
+  baseline-browser-mapping@2.11.46:
+    resolution: {integrity: sha512-Jk24mGVzPSBapc3c6BQYCfVl0utM/TSF2m45rv7N751py9N6Xyfu+gDyAXEUxxREstjLmpCgHq4ucYuQaP9BQQ==}
+    engines: {node: '>=6.0.0'}
+    hasBin: true
+
   brace-expansion@5.0.12:
     resolution: {integrity: sha512-YovQ3rzhaLMIrDjNDMkNS01tea93qhEhG5xy8f6+R0l+dw3Ki+5sCoIoI942iuLZTHWogWktgwVDhU09iNEimQ==}
     engines: {node: 20 || >=22}
@@ -2380,8 +2385,8 @@ packages:
     engines: {node: ^6 || ^7 || ^8 || ^9 || ^10 || ^11 || ^12 || >=13.7}
     hasBin: true
 
-  browserslist@4.29.6:
-    resolution: {integrity: sha512-CmVVIQ3RVc5HxYEc9X84GvxK/C8C1wH8TlKAiO7uTxF8PDwt7r8t9Qk3J9NkMOVzX5O/HbLv3yzxZg9HPrnI9w==}
+  browserslist@4.30.0:
+    resolution: {integrity: sha512-t4ozzUM4hG9tl8A7aKwCVFmXBSbKDkYeduivsnuYQ50ZremInN4uYkxAq4AnwqLxOp03cC4cMf3Dl2VkCxOUEQ==}
     engines: {node: ^6 || ^7 || ^8 || ^9 || ^10 || ^11 || ^12 || >=13.7}
     hasBin: true
 
@@ -2525,8 +2530,8 @@ packages:
   electron-to-chromium@1.5.452:
     resolution: {integrity: sha512-cVvk1YBSj6571VmV6hdJTqj94Y79xSu8cj6Y9t6ae4Y4431z8/7EJFvu3rVp90xhfuv9BpPKUmaLfTo4+FOGBg==}
 
-  electron-to-chromium@1.5.511:
-    resolution: {integrity: sha512-QNtMvwPwR+V6o22/rK59BeKI7BQSElZysdRb1jZUEYBMZ1B+5dGm2fVU2u0t0tyteFsu9oVTI41/M37GQpAWcA==}
+  electron-to-chromium@1.5.514:
+    resolution: {integrity: sha512-RXFaN3odEsS5dAlmZ2k3HJ506RnVpTNBDobgViNgEQ5oz2OFAgOvB1DNgbdz/uff65MD5ngGKF8s3m3anj9uSw==}
 
   emoji-regex@10.6.0:
     resolution: {integrity: sha512-toUI84YS5YmxW219erniWD0CIVOo46xGKColeNQRgOzDorgBi1v4D71/OFzgD9GO2UGKIv1C3Sp8DAn0+j5w7A==}
@@ -3277,8 +3282,8 @@ packages:
     resolution: {integrity: sha512-BdiKAgbfRlvfMq/XzO/AF9NPmaA8a+YpLAyAFTVFBj3gARrAIfWvNq7Q7NE4se3KgFu0KkrvQMxTS0XVnsGzHg==}
     engines: {node: '>=18'}
 
-  node-releases@2.0.69:
-    resolution: {integrity: sha512-d5F42lBs2joQkGNrIMVwWvM9wfSqvU/a3Lg+1GJMbNhflgOE6riYjwjkfCyNzNpvblWPeLIUn5Z78Rx6mAGXBg==}
+  node-releases@2.0.71:
+    resolution: {integrity: sha512-cStaBkGexA4a3nKGgUOEwSMTmRkRtj6KQGFAPpa/erYWTA72Hkc63mAP1pAC+TA96cdXdGbX5mKDojzdqRR1Kg==}
     engines: {node: '>=18'}
 
   nodemailer@10.6.6:
@@ -3771,8 +3776,8 @@ packages:
     peerDependencies:
       browserslist: '>= 4.21.0'
 
-  update-browserslist-db@1.4.0:
-    resolution: {integrity: sha512-WPJuOnjI9FWDct4fB+ej4Mz8opLaw5CDcZ2t44tFZ0vIQVYWzBhWR3mkixuUj/A7+vY4V9+ApOZ2YYLwdgq46w==}
+  update-browserslist-db@1.4.1:
+    resolution: {integrity: sha512-6wmRjs6dnDMdO/Lez70VsBVHFnnKnhH2klppmVds65i3Pf4U93jaxLp789FgG0lJcAdED7bvxPSK5HFDvbMlzQ==}
     hasBin: true
     peerDependencies:
       browserslist: '>= 4.21.0'
@@ -3902,8 +3907,8 @@ packages:
     engines: {node: '>= 10.13.0'}
     hasBin: true
 
-  webpack-sources@3.8.0:
-    resolution: {integrity: sha512-b4GEBcvmxmkU8v5be9hcdtEKgV7TvtToOhCR/RZN2yqA5M02lAH00v1f7JzUhhmgcsrXFQXOYIeyHzdhHzItvQ==}
+  webpack-sources@3.8.1:
+    resolution: {integrity: sha512-OjcooOB+EABwfODAWGMN+SU8RLET9q1maeasrRq1gHprkMwRV0N6xwEOrZsHyZPuNFBaY6StBn9TZUIOgXPHig==}
     engines: {node: '>=10.13.0'}
 
   webpack@5.105.4:
@@ -5499,20 +5504,20 @@ snapshots:
       solid-transition-group: 0.2.3(solid-js@1.9.20)
       superjson: 2.2.7
 
-  '@tanstack/react-query-devtools@5.108.7(@tanstack/react-query@5.108.7(@types/react@19.3.3)(react@19.3.1))(@types/react@19.3.3)(react@19.3.1)':
+  '@tanstack/react-query-devtools@5.108.7(@tanstack/react-query@5.108.7(@types/react@19.3.4)(react@19.3.1))(@types/react@19.3.4)(react@19.3.1)':
     dependencies:
       '@tanstack/query-devtools': 5.108.7
-      '@tanstack/react-query': 5.108.7(@types/react@19.3.3)(react@19.3.1)
+      '@tanstack/react-query': 5.108.7(@types/react@19.3.4)(react@19.3.1)
       react: 19.3.1
     optionalDependencies:
-      '@types/react': 19.3.3
+      '@types/react': 19.3.4
 
-  '@tanstack/react-query@5.108.7(@types/react@19.3.3)(react@19.3.1)':
+  '@tanstack/react-query@5.108.7(@types/react@19.3.4)(react@19.3.1)':
     dependencies:
       '@tanstack/query-core': 5.108.7
       react: 19.3.1
     optionalDependencies:
-      '@types/react': 19.3.3
+      '@types/react': 19.3.4
 
   '@tanstack/solid-virtual@3.13.61(solid-js@1.9.20)':
     dependencies:
@@ -5577,11 +5582,11 @@ snapshots:
     dependencies:
       '@types/node': 26.6.12
 
-  '@types/react-dom@19.3.0(@types/react@19.3.3)':
+  '@types/react-dom@19.3.0(@types/react@19.3.4)':
     dependencies:
-      '@types/react': 19.3.3
+      '@types/react': 19.3.4
 
-  '@types/react@19.3.3':
+  '@types/react@19.3.4':
     dependencies:
       csstype: 3.2.4
 
@@ -5837,6 +5842,8 @@ snapshots:
 
   baseline-browser-mapping@2.11.45: {}
 
+  baseline-browser-mapping@2.11.46: {}
+
   brace-expansion@5.0.12:
     dependencies:
       balanced-match: 4.0.4
@@ -5849,13 +5856,13 @@ snapshots:
       node-releases: 2.0.58
       update-browserslist-db: 1.3.4(browserslist@4.29.3)
 
-  browserslist@4.29.6:
+  browserslist@4.30.0:
     dependencies:
-      baseline-browser-mapping: 2.11.45
+      baseline-browser-mapping: 2.11.46
       caniuse-lite: 1.0.30001835
-      electron-to-chromium: 1.5.511
-      node-releases: 2.0.69
-      update-browserslist-db: 1.4.0(browserslist@4.29.6)
+      electron-to-chromium: 1.5.514
+      node-releases: 2.0.71
+      update-browserslist-db: 1.4.1(browserslist@4.30.0)
 
   buffer-from@1.1.2: {}
 
@@ -5955,7 +5962,7 @@ snapshots:
 
   electron-to-chromium@1.5.452: {}
 
-  electron-to-chromium@1.5.511: {}
+  electron-to-chromium@1.5.514: {}
 
   emoji-regex@10.6.0: {}
 
@@ -6443,11 +6450,11 @@ snapshots:
     dependencies:
       yallist: 3.1.1
 
-  lucide-react@1.89.0(@types/react@19.3.3)(react@19.3.1):
+  lucide-react@1.89.0(@types/react@19.3.4)(react@19.3.1):
     dependencies:
       react: 19.3.1
     optionalDependencies:
-      '@types/react': 19.3.3
+      '@types/react': 19.3.4
 
   magic-string@0.30.21:
     dependencies:
@@ -6903,7 +6910,7 @@ snapshots:
 
   neo-async@2.6.2: {}
 
-  next-intl@4.17.2(@swc/helpers@0.5.24)(@types/react@19.3.3)(next@16.5.3(@babel/core@7.29.7)(@opentelemetry/api@1.9.1)(@playwright/test@1.66.0)(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1):
+  next-intl@4.17.2(@swc/helpers@0.5.24)(@types/react@19.3.4)(next@16.5.3(@babel/core@7.29.7)(@opentelemetry/api@1.9.1)(@playwright/test@1.66.0)(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1):
     dependencies:
       '@eloqnt/config': 0.1.2
       '@eloqnt/extractor': 0.1.2(@swc/helpers@0.5.24)
@@ -6918,9 +6925,9 @@ snapshots:
       negotiator: 1.1.0
       next: 16.5.3(@babel/core@7.29.7)(@opentelemetry/api@1.9.1)(@playwright/test@1.66.0)(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       react: 19.3.1
-      use-intl: 4.16.2(@types/react@19.3.3)(react@19.3.1)
+      use-intl: 4.16.2(@types/react@19.3.4)(react@19.3.1)
     optionalDependencies:
-      '@types/react': 19.3.3
+      '@types/react': 19.3.4
     transitivePeerDependencies:
       - '@swc/helpers'
 
@@ -6966,7 +6973,7 @@ snapshots:
 
   node-releases@2.0.58: {}
 
-  node-releases@2.0.69: {}
+  node-releases@2.0.71: {}
 
   nodemailer@10.6.6: {}
 
@@ -7574,13 +7581,13 @@ snapshots:
       escalade: 3.2.0
       picocolors: 1.1.1
 
-  update-browserslist-db@1.4.0(browserslist@4.29.6):
+  update-browserslist-db@1.4.1(browserslist@4.30.0):
     dependencies:
-      browserslist: 4.29.6
+      browserslist: 4.30.0
       escalade: 3.2.0
       picocolors: 1.1.1
 
-  use-intl@4.16.2(@types/react@19.3.3)(react@19.3.1):
+  use-intl@4.16.2(@types/react@19.3.4)(react@19.3.1):
     dependencies:
       '@eloqnt/icu-minify': 4.16.1
       '@formatjs/fast-memoize': 3.1.8
@@ -7588,7 +7595,7 @@ snapshots:
       intl-messageformat: 12.2.1
       react: 19.3.1
     optionalDependencies:
-      '@types/react': 19.3.3
+      '@types/react': 19.3.4
 
   verkit@0.5.0: {}
 
@@ -7679,7 +7686,7 @@ snapshots:
       - bufferutil
       - utf-8-validate
 
-  webpack-sources@3.8.0: {}
+  webpack-sources@3.8.1: {}
 
   webpack@5.105.4(postcss@8.5.34):
     dependencies:
@@ -7691,7 +7698,7 @@ snapshots:
       '@webassemblyjs/wasm-parser': 1.14.1
       acorn: 8.19.2
       acorn-import-phases: 1.0.4(acorn@8.19.2)
-      browserslist: 4.29.6
+      browserslist: 4.30.0
       chrome-trace-event: 1.0.4
       enhanced-resolve: 5.27.3
       es-module-lexer: 2.3.2
@@ -7707,7 +7714,7 @@ snapshots:
       tapable: 2.3.6
       terser-webpack-plugin: 5.6.1(postcss@8.5.34)(webpack@5.105.4(postcss@8.5.34))
       watchpack: 2.8.1
-      webpack-sources: 3.8.0
+      webpack-sources: 3.8.1
     transitivePeerDependencies:
       - '@minify-html/node'
       - '@swc/core'
@@ -7765,9 +7772,9 @@ snapshots:
 
   zod@4.6.7: {}
 
-  zustand@5.1.0(@types/react@19.3.3)(react@19.3.1):
+  zustand@5.1.0(@types/react@19.3.4)(react@19.3.1):
     optionalDependencies:
-      '@types/react': 19.3.3
+      '@types/react': 19.3.4
       react: 19.3.1
 
   zwitch@2.0.4: {}
